@@ -1,0 +1,1 @@
+allow hal_lineage_touch_default sysfs_nav_keys:file rw_file_perms;

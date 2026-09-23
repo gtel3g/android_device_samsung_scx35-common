@@ -8,6 +8,9 @@ on early-boot
 
 on boot
 
+    chown system system /sys/class/input/nav_keys_disabled
+    chmod 0660 /sys/class/input/nav_keys_disabled
+
     write /sys/class/gpio/export 167
     write /sys/class/gpio/gpio167/direction out
     write /sys/class/gpio/gpio167/value 1
