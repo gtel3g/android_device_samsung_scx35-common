@@ -194,7 +194,7 @@ endif
 
 # Memory configuration
 PRODUCT_PROPERTY_OVERRIDES += \
-	ro.config.low_ram=true \
+	ro.config.low_ram=false \
 	ro.statsd.enable=false
 
 # Keep ART footprint small without inheriting Android Go memory policy.
